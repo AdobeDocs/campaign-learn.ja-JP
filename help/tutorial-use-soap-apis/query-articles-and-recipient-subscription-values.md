@@ -45,4 +45,4 @@ ht-degree: 92%
 
 >[!VIDEO](https://video.tv.adobe.com/v/336537?quality=12&learn=on){transcript=true}
 
-次の手順：[登録している受信者に配信を送信する ](/help/tutorial-use-soap-apis/send-delivery-to-subscribed-recipients.md)
+次の手順：[登録している受信者に配信を送信する &#x200B;](/help/tutorial-use-soap-apis/send-delivery-to-subscribed-recipients.md)
