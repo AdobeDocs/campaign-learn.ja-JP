@@ -1,5 +1,5 @@
 ---
-title: マーケティングプラン、プログラムおよびキャンペーンの作成
+title: マーケティングプラン、プログラム、キャンペーンの作成
 description: クロスチャネルマーケティングキャンペーンを効果的に計画、実行、測定するのに役立つ、Adobe Campaign の主な概念を理解します。
 feature: Campaigns
 jira: KT-7830
@@ -25,14 +25,14 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
 source-wordcount: '70'
-ht-degree: 100%
+ht-degree: 90%
 ---
 # マーケティングプラン、プログラムおよびキャンペーンの作成
 
 マーケティングプラン、プログラム、キャンペーンを作成する方法、キャンペーンのプロパティを設定する方法、スケジュールの使用方法について説明します。
 このビデオでは、ご利用のインスタンスで実行できる演習について説明します。
 
->[!VIDEO](https://video.tv.adobe.com/v/3449894?captions=jpn&quality=12&learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/333810?quality=12&learn=on){transcript=true}

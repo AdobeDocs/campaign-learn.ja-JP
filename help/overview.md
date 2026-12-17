@@ -1,5 +1,5 @@
 ---
-title: Adobe Campaign v8 クライアントコンソールチュートリアル
+title: Campaign v8 チュートリアル
 description: Adobe Campaign は、クロスチャネルのカスタマーエクスペリエンスを設計するためのプラットフォームであり、視覚的なキャンペーンオーケストレーション、リアルタイムインタラクション管理およびクロスチャネル実行のための環境を提供します。 このユーザーガイドには、Adobe Campaign V8 クライアントコンソールの数々の特長や機能に関するビデオとチュートリアルが含まれています。
 sub-product: Campaign V8
 feature: Overview
@@ -39,10 +39,10 @@ topic_v2:
     internal-label: Customer experience
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
-source-wordcount: '473'
-ht-degree: 100%
+source-wordcount: '470'
+ht-degree: 99%
 ---
 # Adobe Campaign v8 クライアントコンソールチュートリアル
 
@@ -51,7 +51,7 @@ Adobe Campaign は、クロスチャネルのカスタマーエクスペリエ�
 参照
 
 >[!INFO]
-> 質問はありますか？ 同僚と経験を共有したり、意見交換したりしますか？ または、アドビチームの学習コンテンツに関するフィードバックはありますか？ [Adobe Campaign の学習コミュニティスレッド](https://experienceleaguecommunities.adobe.com?lang=ja:443/t5/adobe-campaign-classic/join-the-discussion-on-adobe-campaign-learning/td-p/419096)で会話にご参加ください。
+> 質問はありますか？ 同僚と経験を共有したり、意見交換したりしますか？ または、アドビチームの学習コンテンツに関するフィードバックはありますか？ [Adobe Campaign の学習コミュニティスレッド](https://experienceleaguecommunities.adobe.com:443/t5/adobe-campaign-classic/join-the-discussion-on-adobe-campaign-learning/td-p/419096)で会話にご参加ください。
 > 
 > これらのチュートリアルは、お探しのものではありませんか？
 > Campaign web ユーザーインターフェイスの使用方法のガイダンスについては、[Adobe Campaign web ユーザーインターフェイスチュートリアル](https://experienceleague.adobe.com/docs/campaign-web-learn/tutorials/overview.html?lang=ja)を参照してください。

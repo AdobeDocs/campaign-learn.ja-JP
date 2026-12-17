@@ -1,5 +1,5 @@
 ---
-title: 定義済みフィルターを使用した疲労管理
+title: 定義済みフィルターを使用した疲労の管理
 description: フィルターを使用して Adobe Campaign で疲労管理を実装する方法を説明します。
 feature: Fatigue Management
 jira: KT-7958
@@ -32,14 +32,14 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
 source-wordcount: '48'
-ht-degree: 100%
+ht-degree: 89%
 ---
 # 定義済みフィルターを使用した疲労管理
 
 疲労管理では、受信者への過剰勧誘を避けるために、メッセージの頻度と数量を制御します。
 フィルターを使用して Adobe Campaign に疲労管理を実装する方法を説明します。
 
->[!VIDEO](https://video.tv.adobe.com/v/3444601?captions=jpn&quality=12&learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/333778?quality=12&learn=on){transcript=true}

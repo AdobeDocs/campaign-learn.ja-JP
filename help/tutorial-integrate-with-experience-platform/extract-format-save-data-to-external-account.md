@@ -1,5 +1,5 @@
 ---
-title: エクスポートワークフローの作成（パート 2） - データの抽出、書式設定、外部アカウントへの保存
+title: 書き出しワークフローの作成 – データの抽出と保存
 description: エクスポートワークフローの作成チュートリアルのパート 2 では、エクスポートするデータの書式設定方法と、データを外部アカウントに保存する方法を学びます。
 feature: Data Management, Workflows
 jira: KT-8160
@@ -33,16 +33,16 @@ level_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
-source-wordcount: '94'
-ht-degree: 100%
+source-wordcount: '87'
+ht-degree: 90%
 ---
 # エクスポートワークフローの作成（パート 2）：データの抽出、書式設定、外部アカウントへの保存
 
 エクスポートワークフローの作成チュートリアルのパート 2 では、エクスポートするデータの書式設定方法と、データを外部アカウントに保存する方法を学びます。
 
->[!VIDEO](https://video.tv.adobe.com/v/3449895?captions=jpn&quality=12&learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/336391?quality=12&learn=on){transcript=true}
 
 ## Assets
 

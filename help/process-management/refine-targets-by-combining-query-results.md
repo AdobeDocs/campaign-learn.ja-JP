@@ -1,5 +1,5 @@
 ---
-title: クエリ結果の組み合わせによるターゲットの絞り込み
+title: クエリ結果を組み合わせてターゲットを絞り込む
 description: クエリの結果をワークフローの中で結合するために、積集合アクティビティまたは和集合アクティビティを使用してターゲットを絞り込む方法について説明します。
 feature: Workflows, Targeting Activity, Query Editor
 jira: KT-7844
@@ -32,13 +32,13 @@ role_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
 source-wordcount: '50'
-ht-degree: 100%
+ht-degree: 88%
 ---
 # クエリ結果の組み合わせによるターゲットの絞り込み
 
 クエリの結果をワークフローの中で結合するために、積集合アクティビティまたは和集合アクティビティを使用してターゲットを絞り込む方法について説明します。
 
->[!VIDEO](https://video.tv.adobe.com/v/3429334?captions=jpn&quality=12&learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/334304?quality=12&learn=on){transcript=true}

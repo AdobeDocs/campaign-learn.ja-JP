@@ -1,5 +1,5 @@
 ---
-title: テクニカルチュートリアル - Adobe Campaign の SMS の設定
+title: Adobe Campaign用SMSの設定
 description: SMTP プロバイダー用の SMS アカウントの設定方法と、設定の分析およびトラブルシューティング方法について説明します。
 feature: SMS
 role: Admin, Developer
@@ -22,10 +22,10 @@ role_v2:
     internal-label: Admin
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
-source-wordcount: '224'
-ht-degree: 100%
+source-wordcount: '222'
+ht-degree: 97%
 ---
 # テクニカルチュートリアル - Adobe Campaign の SMS の設定
 

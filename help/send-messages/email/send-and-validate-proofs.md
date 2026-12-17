@@ -1,5 +1,5 @@
 ---
-title: 配達確認の送信と検証
+title: プルーフの送信と検証
 description: メール配信の配達確認を送信して検証する方法を説明します。
 feature: Email, Proofs
 jira: KT-7848
@@ -30,13 +30,13 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
 source-wordcount: '32'
-ht-degree: 100%
+ht-degree: 87%
 ---
 # 配達確認の送信と検証
 
 メール配信の配達確認を送信して検証する方法を説明します。
 
->[!VIDEO](https://video.tv.adobe.com/v/3447000?captions=jpn&quality=12&learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/333404?quality=12&learn=on){transcript=true}

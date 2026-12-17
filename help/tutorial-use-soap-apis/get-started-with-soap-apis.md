@@ -1,5 +1,5 @@
 ---
-title: SOAP API の基本を学ぶ
+title: SOAP APIの基本を学ぶ
 description: API リクエストで使用する Postman を使ってセッショントークンを生成する方法を説明します。
 feature: API
 jira: KT-8163
@@ -24,15 +24,15 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
 source-wordcount: '52'
-ht-degree: 100%
+ht-degree: 90%
 ---
 # SOAP API の基本を学ぶ
 
 API リクエストで使用する Postman を使ってセッショントークンを生成する方法を説明します。
 
->[!VIDEO](https://video.tv.adobe.com/v/3449476?captions=jpn&quality=12&learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/336536?quality=12&learn=on){transcript=true}
 
 次に視聴するビデオ：[ 手順 2 - 受信者と記事を追加して SOAP API リクエストを使用する ](/help/tutorial-use-soap-apis/add-recipients-and-articles-using-soap-api-requests.md)

@@ -1,5 +1,5 @@
 ---
-title: SMS 配信の作成方法
+title: SMS配信の作成
 description: SMS 配信の作成方法を説明します。
 feature: SMS
 jira: KT-7797
@@ -28,13 +28,13 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
-source-wordcount: '24'
-ht-degree: 100%
+source-wordcount: '22'
+ht-degree: 81%
 ---
 # SMS 配信の作成
 
 SMS 配信の作成方法を説明します。
 
->[!VIDEO](https://video.tv.adobe.com/v/3441805?captions=jpn&quality=12&learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/335706?quality=12&learn=on){transcript=true}

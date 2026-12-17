@@ -24,15 +24,15 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
 source-wordcount: '87'
-ht-degree: 100%
+ht-degree: 90%
 ---
 # SOAP API リクエストを使用した受信者と記事の追加
 
 Campaign SOAP API を使用して新しい受信者を作成する方法を説明します。 SOAP API を使用してカスタム記事データスキーマを作成し、記事を送信する方法を説明します。
 
->[!VIDEO](https://video.tv.adobe.com/v/3453533?captions=jpn&quality=12&learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/336386?quality=12&learn=on){transcript=true}
 
 次に視聴するビデオ：[手順 3 - SOAP API を使用したユーザーの登録](/help/tutorial-use-soap-apis/subscribe-users-via-soap-api.md)

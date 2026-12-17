@@ -1,5 +1,5 @@
 ---
-title: ワークフローでの SOAP API の使用 - はじめに
+title: ワークフローでのSOAP APIの使用 – 概要
 description: Adobe Campaign Soap API を使用し、API 経由で受信したデータに基づいて高度な配信ワークフローを作成する方法を説明します。
 feature: API
 jira: KT-7772
@@ -25,15 +25,15 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
 source-wordcount: '67'
-ht-degree: 100%
+ht-degree: 91%
 ---
 # ワークフローでの SOAP API の使用 - はじめに
 
 Adobe Campaign Soap API を使用し、API 経由で受信したデータに基づいて高度な配信ワークフローを作成する方法を説明します。
 
->[!VIDEO](https://video.tv.adobe.com/v/3438335?captions=jpn&quality=12&learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/336639?quality=12&learn=on){transcript=true}
 
 次のビデオ：[手順 1：SOAP API の基本を学ぶ](/help/tutorial-use-soap-apis/get-started-with-soap-apis.md)

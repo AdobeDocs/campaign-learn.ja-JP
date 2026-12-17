@@ -1,5 +1,5 @@
 ---
-title: 記述的な分析レポートの生成
+title: 記述分析レポートの生成
 description: Adobe Campaign V8 のワークフローから記述的な分析レポートを生成する方法を説明します。
 feature: Reporting
 jira: KT-7841
@@ -31,13 +31,13 @@ level_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
 source-wordcount: '36'
-ht-degree: 100%
+ht-degree: 86%
 ---
 # 記述的な分析レポートの生成
 
 ワークフローから[!UICONTROL 記述的分析レポート]を生成する方法を説明します。
 
->[!VIDEO](https://video.tv.adobe.com/v/3448830?captions=jpn&quality=12&learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/333994?quality=12&learn=on){transcript=true}

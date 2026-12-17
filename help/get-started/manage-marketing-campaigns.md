@@ -25,7 +25,7 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
 source-wordcount: '42'
 ht-degree: 100%
@@ -34,4 +34,4 @@ ht-degree: 100%
 
 クロスチャネルマーケティングキャンペーンを効果的に計画、実行、測定するのに役立つ、 [!UICONTROL Adobe Campaign] の主要概念を理解します。
 
->[!VIDEO](https://video.tv.adobe.com/v/3449645?captions=jpn&quality=12&learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/335608?quality=12&learn=on){transcript=true}

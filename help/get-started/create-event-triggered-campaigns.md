@@ -1,5 +1,5 @@
 ---
-title: イベントトリガーキャンペーンの作成
+title: イベントをトリガーとしたキャンペーンの作成
 description: イベントトリガーキャンペーンを作成する方法とその用途を説明します。
 feature: Workflows, Targeting Activity
 jira: KT-7783
@@ -32,13 +32,13 @@ role_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
 source-wordcount: '32'
-ht-degree: 100%
+ht-degree: 87%
 ---
 # イベントトリガーキャンペーンの作成
 
 イベントトリガーキャンペーンを作成する方法とその用途を説明します。
 
->[!VIDEO](https://video.tv.adobe.com/v/3429348?captions=jpn&quality=12&learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/334478?quality=12&learn=on){transcript=true}

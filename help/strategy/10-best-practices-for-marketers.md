@@ -1,5 +1,5 @@
 ---
-title: マーケター向け Adobe Campaign 成功のベストプラクティス 10 件
+title: マーケティングにおけるAdobe Campaignの活用方法を解説します
 description: Adobe Campaign の担当者がデジタル消費者の変革を解き放ち、迅速に実現し、顧客により優れたエクスペリエンスを提供するのに役立つベストプラクティス 10 件について説明します。
 doc-type: article
 feature: Personalization, Campaigns, Subscriptions, Deliverability
@@ -41,10 +41,10 @@ topic_v2:
     internal-label: Insights
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
 source-wordcount: '1354'
-ht-degree: 100%
+ht-degree: 99%
 ---
 # マーケター向けの [!DNL Adobe Campaign] 成功のベストプラクティス 10 件
 

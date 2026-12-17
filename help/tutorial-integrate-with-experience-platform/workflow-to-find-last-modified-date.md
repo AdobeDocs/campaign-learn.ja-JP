@@ -1,5 +1,5 @@
 ---
-title: エクスポートワークフローの作成（パート 1） - 受信者リストの最終変更日を検索する
+title: 書き出しワークフローの作成 – 最終変更日の検索
 description: エクスポートワークフローの作成チュートリアルのパート 1 では、Experience Platform セグメントから作成された受信者リストの最終変更日を検索するワークフローの作成方法を説明します。
 feature: Data Management, Workflows
 jira: KT-8162
@@ -33,16 +33,16 @@ level_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
-source-wordcount: '123'
-ht-degree: 100%
+source-wordcount: '116'
+ht-degree: 92%
 ---
 # エクスポートワークフローの作成（パート 1） - 受信者リストの最終変更日を検索する
 
 エクスポートワークフローの作成チュートリアルのパート 1 では、Experience Platform セグメントから作成された受信者リストの最終変更日を検索するワークフローの作成方法を説明します。
 
->[!VIDEO](https://video.tv.adobe.com/v/3450048?captions=jpn&quality=12&learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/336387?quality=12&learn=on){transcript=true}
 
 ## Assets
 

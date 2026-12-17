@@ -1,5 +1,5 @@
 ---
-title: 受信者データを Campaign から Experience Platform に読み込む
+title: Experience PlatformからCampaignへの受信者データのインポート
 description: Adobe Experience Platform から Campaign に受信者データを読み込むために Adobe Campaign で外部アカウントを設定する方法を説明します。 Experience Platform から読み込んだ受信者をアップロードおよびターゲットにするワークフローの作成方法を理解します。
 feature: Data Management, Workflows
 jira: KT-8173
@@ -31,13 +31,13 @@ level_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
 source-wordcount: '92'
-ht-degree: 100%
+ht-degree: 91%
 ---
 # Experience Platform から受信者データをインポートしてメールを送信
 
 Adobe Experience Platform から Campaign に受信者データを読み込むために Adobe Campaign で外部アカウントを設定する方法を説明します。 Experience Platform  から読み込んだ受信者をアップロードおよびターゲットにするワークフローの作成方法を理解します。
 
->[!VIDEO](https://video.tv.adobe.com/v/3453478?captions=jpn&quality=12&learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/336641?quality=12&learn=on){transcript=true}

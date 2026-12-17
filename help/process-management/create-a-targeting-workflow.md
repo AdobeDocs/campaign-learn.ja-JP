@@ -34,10 +34,10 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
 source-wordcount: '47'
-ht-degree: 100%
+ht-degree: 91%
 ---
 # ターゲティングワークフローの作成
 
@@ -45,4 +45,4 @@ Adobe Campaign では、ワークフローを使用して、ターゲティン�
 
 ターゲティングワークフローを使用して複数の配信ターゲットを定義する方法を説明します。
 
->[!VIDEO](https://video.tv.adobe.com/v/3450189?captions=jpn&quality=12&learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/342083?quality=12&learn=on){transcript=true}
