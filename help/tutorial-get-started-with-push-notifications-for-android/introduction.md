@@ -1,5 +1,5 @@
 ---
-title: Android 向けプッシュ通知の概要 - はじめに
+title: Android プッシュ通知の概要
 description: このチュートリアルでは、プッシュ通知を Adobe Campaign から送信し、Android™ アプリで受信する手順について説明します。
 feature: Push
 jira: KT-6438
@@ -33,10 +33,10 @@ level_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
-source-wordcount: '331'
-ht-degree: 100%
+source-wordcount: '329'
+ht-degree: 98%
 ---
 # Android 向けプッシュ通知の概要 - はじめに
 

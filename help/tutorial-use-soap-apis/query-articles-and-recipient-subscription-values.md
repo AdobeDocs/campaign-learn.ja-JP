@@ -1,5 +1,5 @@
 ---
-title: 記事と受信者のサブスクリプション値のクエリ
+title: 記事と受信者の購読値のクエリ
 description: 様々なターゲティングとフィルタリングディメンションを使用してデータをクエリする方法、および自動コンテンツダイジェスト配信を作成する使用例に積集合を使用して出力を結合する方法について説明します。
 feature: Workflows, Targeting Activity, Query Editor
 jira: KT-8166
@@ -34,10 +34,10 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
 source-wordcount: '82'
-ht-degree: 100%
+ht-degree: 92%
 ---
 # 記事と受信者のサブスクリプション値のクエリ
 
@@ -45,4 +45,4 @@ ht-degree: 100%
 
 >[!VIDEO](https://video.tv.adobe.com/v/3452891?captions=jpn&quality=12&learn=on){transcript=true}
 
-次の手順：[登録している受信者に配信を送信する ](/help/tutorial-use-soap-apis/send-delivery-to-subscribed-recipients.md)
+次の手順：[登録している受信者に配信を送信する &#x200B;](/help/tutorial-use-soap-apis/send-delivery-to-subscribed-recipients.md)

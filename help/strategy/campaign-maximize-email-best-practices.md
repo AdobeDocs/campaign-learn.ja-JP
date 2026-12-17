@@ -1,5 +1,5 @@
 ---
-title: メールの ROI の最大化と購読者の再エンゲージメントに関するベストプラクティスの概要
+title: メール ROIの最大化と加入者のリエンゲージメントの向上
 description: メールの ROI を最大化する方法と、購読者の再エンゲージメントに関するベストプラクティスについて説明します。 購読者のエンゲージメントを向上させるための戦略とメールキャンペーンの全体的な成功を理解します。
 solution: Campaign
 role: User
@@ -34,10 +34,10 @@ topic_v2:
     internal-label: Data collection
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
-source-wordcount: '1474'
-ht-degree: 100%
+source-wordcount: '1471'
+ht-degree: 99%
 ---
 # メールの ROI と購読者の再エンゲージメントに関するベストプラクティス
 

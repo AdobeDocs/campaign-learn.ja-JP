@@ -1,5 +1,5 @@
 ---
-title: Adobe Experience Platform 上での S3 をソースとする Campaign データの接続
+title: Adobe Experience PlatformでCampaign DataをS3と連携する
 description: ソースコネクタを使用してデータを Experience Platform に取り込んだ後、キャンペーンログをエクスポートしてプロファイルデータを更新する方法を説明します。
 feature: Data Management
 jira: KT-8159
@@ -28,10 +28,10 @@ level_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
-source-wordcount: '64'
-ht-degree: 100%
+source-wordcount: '62'
+ht-degree: 85%
 ---
 # Adobe Experience Platform 上での S3 をソースとする Campaign データの接続
 

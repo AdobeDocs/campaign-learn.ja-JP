@@ -1,5 +1,5 @@
 ---
-title: メール配信アクティビティと配信アクティビティの比較
+title: メール配信アクティビティと配信アクティビティ
 description: このビデオでは、配信テンプレートの設定方法と使用方法について説明します。
 feature: Delivery Templates
 jira: KT-3232
@@ -14,10 +14,10 @@ product_v2:
 feature_v2:
   - id: fc09322a-8f3d-5905-be3d-96adfa806a40
     internal-label: Delivery Templates
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
 source-wordcount: '62'
-ht-degree: 100%
+ht-degree: 90%
 ---
 
 # メール配信アクティビティと配信アクティビティの比較
